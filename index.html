@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyLife Pharmacy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">💊 HealthyLife</div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+            <li onclick="scrollToSection('home')">Home</li>
+            <li onclick="scrollToSection('about')">About</li>
+            <li onclick="scrollToSection('contact')">Contact</li>
+            <li onclick="openConsultation()">Consultation</li>
+        </ul>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 (<span id="cart-count">0</span>)
+        </div>
+    </nav>
+
+    
+    <div class="slider">
+
+    <div class="slides">
+        <img src="./images/pic2.jpg" class="slide active">
+        <img src="./images/pic1.jpg" class="slide">
+        <img src="./images/pic3.jpg" class="slide">
+        <img src="./images/pic4.jpg" class="slide">
+    </div>
+
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</div>
+    
+    
+    <section class="category-section">
+  <h2>Shop by Category</h2>
+
+  <div class="slider-container">
+    <!-- <button class="nav-btn prev">&#10094;</button> -->
+
+    <div class="category-slider" id="slider">
+
+      <div class="category-card">
+        <img src="images/pain.jpg" alt="Pain Management">
+        <p>Pain Management</p>
+      </div>
+
+      <div class="category-card">
+        <img src="images/cough.jpg" alt="Cold & Cough">
+        <p>Cold & Cough</p>
+      </div>
+
+      <div class="category-card">
+        <img src="images/chronic.jpg" alt="Chronic Disease">
+        <p>Chronic Disease</p>
+      </div>
+
+      <div class="category-card">
+        <img src="images/vitamins.jpg" alt="Vitamins">
+        <p>Vitamins & Supplements</p>
+      </div>
+
+      <div class="category-card">
+        <img src="images/others.jpg" alt="Other Ailments">
+        <p>Other Ailments</p>
+      </div>
+
+    </div>
+
+    <!-- <button class="nav-btn next">&#10095;</button> -->
+  </div>
+</section>
+    
+ <!-- Products -->
+    <section class="products" id="product-list"></section>
+
+
+    
+    <!-- Home Section -->
+    <section id="home" class="welcome">
+        <h1>Welcome to HealthyLife Pharmacy</h1>
+        <p>Your trusted online medicine store</p>
+        <button class="consult-btn" onclick="openConsultation()">Book Consultation</button>
+    </section>
+
+    <section class="hero">
+        <div class="container">
+            
+            <!-- Text Section -->
+            <div class="text-content">
+                <h1>Titilayo Oluwatoyin</h1>
+                <h2>Experienced & Dedicated Pharmacist</h2>
+                <p>
+                    I am a highly experienced and dedicated pharmacist with many years of professional 
+                    practice in pharmaceutical care, medication management, and patient counseling. 
+                    Throughout my career, I have developed strong expertise in dispensing prescription 
+                    medications, ensuring drug safety, and providing evidence-based guidance to patients 
+                    and healthcare professionals.
+                </p>
+                <button class="contact-btn">Contact Me</button>
+            </div>
+
+            <!-- Image Section -->
+            <div class="image-content">
+                <img src="./images/mum.jpg" alt="Pharmacist Photo">
+            </div>
+
+
+ 
+
+        </div>
+    <br><br>
+    <div class="text-content" style="text-align: left; padding-left: 10px;">
+        <h2 class="">Pharmacy services</h2>
+
+        <li>Asthma Support Service</li>
+        <li>Blood Glucose Check</li>
+        <li>Medicine Use Review</li>
+        <li>Travel health Service</li>
+        <li>Weight Management</li>
+        </div>
+               <br><br>
+          
+              <div class="text-content" style="padding-left: 10px;">
+               <h2>What You Should Know</h2>
+               <img src="##" alt="">
+               <h3 style="color: white;">Drug Safety</h3>
+               <li>Always take the correct dose</li>
+               <li>Always use at the right time</li>
+               <li>Always follow duration prescribed</li>
+               <li>Always check expiry date</li>
+               <li>Never double dose/ if you foget one </li>
+                <li>Never stop antibiotics halfway</li>
+                <li>Never mix Medicine without advice.</li>
+               </div>
+               <br><br>
+
+
+
+    </section>
+
+    
+    <!-- About Section -->
+    <section id="about" class="about">
+       
+        <h2>About Us</h2>
+        <p>We provide quality medicines and professional consultation services to ensure your health and safety.</p>
+    </section>
+
+   
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button>Send Message</button>
+    </section>
+
+    <!-- Cart -->
+    <div class="cart" id="cart">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <h3>Total: ₦<span id="cart-total">0</span></h3>
+        <button class="checkout">Checkout</button>
+    </div>
+
+    <!-- Consultation Modal -->
+    <div class="modal" id="consultation-modal">
+        <div class="modal-content">
+            <h2>Online Consultation</h2>
+            <p>Chat with our pharmacist for medical advice.</p>
+            <input type="text" placeholder="Describe your symptoms">
+            <button>Start Consultation</button>
+            <span class="close" onclick="closeConsultation()">&times;</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+       <script src="script2.js"></script>
+</body>
+</html>
